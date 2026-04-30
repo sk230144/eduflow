@@ -7,6 +7,9 @@ import Topbar from "@/components/shared/topbar";
 export default function DashboardShell({ role, children }: { role: string; children: React.ReactNode }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
+
+
+  
   return (
     <div className="flex h-screen overflow-hidden bg-background">
       <Sidebar role={role} open={sidebarOpen} onClose={() => setSidebarOpen(false)} />
